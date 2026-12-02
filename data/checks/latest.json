@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-01T15:16:14Z",
+ "generated": "2026-12-02T15:16:46Z",
  "latest": {
   "boe-autonomico|spain/catalonia/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {
     "awaiting_text": 4,
@@ -17,26 +17,26 @@
     "repo": 378,
     "source_in_scope": 382
    },
-   "check_id": "es-boe-autonomico-20261201T150932Z",
+   "check_id": "es-boe-autonomico-20261202T150951Z",
    "commits": null,
    "corpus": "spain/catalonia/acts",
    "error": "KeyError: 'backfill'",
-   "finished": "2026-12-01T15:14:42Z",
+   "finished": "2026-12-02T15:15:10Z",
    "flags": [
     {
-     "detail": "107 norms new or updated at the BOE over 7 days ago are not here in that form",
+     "detail": "108 norms new or updated at the BOE over 7 days ago are not here in that form",
      "flag": "publish-lag"
     }
    ],
    "gap": 120,
-   "note": "the BOE's list of 12504 consolidated norms (8877 Estatal, 3627 Autonómico) was read once at 15:05 UTC for the 20 Spanish corpora (check es-boe-autonomico-20261201T150536Z); this repository's data run to 2026-10-30; 3 norms whose force ran out at the BOE are not held: outside this repository's scope",
+   "note": "the BOE's list of 12504 consolidated norms (8877 Estatal, 3627 Autonómico) was read once at 15:05 UTC for the 20 Spanish corpora (check es-boe-autonomico-20261202T150538Z); this repository's data run to 2026-10-30; 3 norms whose force ran out at the BOE are not held: outside this repository's scope",
    "outcome": "failed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 134,
+   "requests": 133,
    "runner": "lawwatch spain (e9c9e7e229)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -44,9 +44,9 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-01T12:45:26Z",
+   "snapshot": "2026-12-02T11:34:27Z",
    "source": "boe-autonomico",
-   "started": "2026-12-01T15:09:32Z",
+   "started": "2026-12-02T15:09:51Z",
    "unexplained": 0,
    "verify": null
   }
