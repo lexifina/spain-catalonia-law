@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-14T15:18:35Z",
+ "generated": "2026-12-15T15:18:45Z",
  "latest": {
   "boe-autonomico|spain/catalonia/acts": {
-   "attempt": 9,
+   "attempt": 8,
    "audit": null,
    "census": {
     "awaiting_text": 4,
@@ -17,11 +17,11 @@
     "repo": 378,
     "source_in_scope": 382
    },
-   "check_id": "es-boe-autonomico-20261214T151035Z",
+   "check_id": "es-boe-autonomico-20261215T151032Z",
    "commits": null,
    "corpus": "spain/catalonia/acts",
    "error": "KeyError: 'backfill'",
-   "finished": "2026-12-14T15:15:46Z",
+   "finished": "2026-12-15T15:15:42Z",
    "flags": [
     {
      "detail": "112 norms new or updated at the BOE over 7 days ago are not here in that form",
@@ -29,14 +29,14 @@
     }
    ],
    "gap": 120,
-   "note": "the BOE's list of 12508 consolidated norms (8879 Estatal, 3629 Autonómico) was read once at 15:05 UTC for the 20 Spanish corpora (check es-boe-autonomico-20261214T150539Z); this repository's data run to 2026-10-30; 3 norms whose force ran out at the BOE are not held: outside this repository's scope",
+   "note": "the BOE's list of 12509 consolidated norms (8880 Estatal, 3629 Autonómico) was read once at 15:05 UTC for the 20 Spanish corpora (check es-boe-autonomico-20261215T150536Z); this repository's data run to 2026-10-30; 3 norms whose force ran out at the BOE are not held: outside this repository's scope",
    "outcome": "failed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 133,
+   "requests": 134,
    "runner": "lawwatch spain (e9c9e7e229)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -44,9 +44,9 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-14T13:13:31Z",
+   "snapshot": "2026-12-15T12:02:09Z",
    "source": "boe-autonomico",
-   "started": "2026-12-14T15:10:35Z",
+   "started": "2026-12-15T15:10:32Z",
    "unexplained": 0,
    "verify": null
   }
