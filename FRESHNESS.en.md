@@ -9,7 +9,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 ### BOE consolidated legislation, autonomous communities (open data) · `spain/catalonia/acts`
 
 - The official source last read and every act held here checked against it: **2026-11-23 13:54 UTC**.
-- Acts held here: 378; current at the source: 263; changed at the source since the version held here: 115; no longer at the source: 0.
-- Not published: 119 (changed at the source since the version held here: 115, outside this repository's scope: 3, new at the source, not published here yet: 1); with no reason: 0.
+- Acts held here: 378; current at the source: 261; changed at the source since the version held here: 117; no longer at the source: 0.
+- Not published: 121 (changed at the source since the version held here: 117, outside this repository's scope: 3, new at the source, not published here yet: 1); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.en.md). For programs: [data/checks/latest.json](data/checks/latest.json).
