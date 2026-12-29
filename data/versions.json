@@ -14886,6 +14886,20 @@
      "sha256": "f2ff39fe9ec782aab8303fad91b1b13baedee32f74a462984f13de3fd02edd2b"
     }
    ]
+  },
+  {
+   "slug": "ley-2026-014",
+   "short": "Ley 14/2026, de 21 de octubre",
+   "title": "Ley 14/2026, de 21 de octubre, de las Cámaras Oficiales de Comercio, Industria, Servicios y Navegación y del Consejo General de las Cámaras Oficiales de Comercio, Industria, Servicios y Navegación de Cataluña.",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-25030",
+   "versions": [
+    {
+     "from": "2026-11-12",
+     "units": 89,
+     "source_url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2026-25030",
+     "sha256": "fbd82235f26280bdd4a1d968d0c0dd2666843c36e89bffa3d54ee1cb23b7ce54"
+    }
+   ]
   }
  ]
 }
