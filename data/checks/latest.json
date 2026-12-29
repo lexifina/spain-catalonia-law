@@ -1,11 +1,22 @@
 {
- "generated": "2026-12-22T15:19:41Z",
+ "generated": "2026-12-29T06:14:03Z",
  "latest": {
   "boe-autonomico|spain/catalonia/acts": {
-   "attempt": 9,
-   "audit": null,
+   "attempt": 1,
+   "audit": {
+    "examples": [
+     "BOE-A-2006-13087: 10 of 291 blocks of the page not found here; 1207 of 219628 letters here not on the page as such"
+    ],
+    "match_neither": 1,
+    "match_new": 1,
+    "match_old": 0,
+    "method": "the BOE's consolidated-text page (www.boe.es/buscar/act.php?id=<id>, HTML, the text as the BOE publishes it for readers) read for norms published or read this check, and compared with the files at the tip, letters and digits: every block of the page found in the files, and at most 3% of the files' letters not on the page as such (heading blocks the XML keeps and the page no longer shows)",
+    "sampled": 2,
+    "unread": 0
+   },
    "census": {
     "awaiting_text": 0,
+    "checked": 2,
     "current": 261,
     "gone": 0,
     "held": 378,
@@ -17,38 +28,63 @@
     "repo": 378,
     "source_in_scope": 382
    },
-   "check_id": "es-boe-autonomico-20261222T151103Z",
-   "commits": null,
+   "check_id": "es-boe-autonomico-20261229T061149Z",
+   "commits": {
+    "count": 2,
+    "from": "2438d915fd5a394a16c52b0b13e1643c66d0620f",
+    "to": "5b76ac23bfefccc2e339051e909da4ae41a51a35"
+   },
    "corpus": "spain/catalonia/acts",
-   "error": "KeyError: 'backfill'",
-   "finished": "2026-12-22T15:16:28Z",
+   "error": null,
+   "finished": "2026-12-29T06:12:09Z",
    "flags": [
     {
-     "detail": "109 norms new or updated at the BOE over 7 days ago are not here in that form",
+     "detail": "111 norms new or updated at the BOE over 7 days ago are not here in that form after this check's update",
      "flag": "publish-lag"
+    },
+    {
+     "detail": "1 of 2 read again by a second route disagree",
+     "flag": "audit-disagrees"
     }
    ],
-   "gap": 121,
-   "note": "the BOE's list of 12516 consolidated norms (8886 Estatal, 3630 Autonómico) was read once at 15:06 UTC for the 20 Spanish corpora (check es-boe-autonomico-20261222T150606Z); this repository's data run to 2026-10-30; 3 norms whose force ran out at the BOE are not held: outside this repository's scope",
-   "outcome": "failed",
+   "gap": 120,
+   "note": "the BOE's list of 12520 consolidated norms (8890 Estatal, 3630 Autonómico) was read once at 05:19 UTC for the 20 Spanish corpora (check es-boe-estatal-20261229T051859Z); this repository's data run to 2026-10-30; 3 norms whose force ran out at the BOE are not held: outside this repository's scope",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "BOE-A-2026-25030"
+    ],
     "changed": [],
     "removed": []
    },
-   "requests": 139,
+   "requests": 17,
    "runner": "lawwatch spain (e9c9e7e229)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "BOE-A-2003-15896",
+     "BOE-A-2006-13087",
+     "BOE-A-2022-13533",
+     "DOGC-f-2002-90024"
+    ],
     "removed": []
    },
-   "snapshot": "2026-12-22T12:47:42Z",
+   "snapshot": "2026-12-28T14:59:06Z",
    "source": "boe-autonomico",
-   "started": "2026-12-22T15:11:03Z",
+   "started": "2026-12-29T06:11:49Z",
    "unexplained": 0,
-   "verify": null
+   "verify": {
+    "cycle_days": 30,
+    "examples": [],
+    "held": 1,
+    "method": "each norm's consolidated XML read again from the BOE (api/legislacion-consolidada/id/<id>, 2 reads, 2.5 s apart), rendered by the repository's own builder (es_ccaa.py and gitlaw_common), and the text in force today compared with the files at the tip of main, git blob by git blob (byte for byte); a rotating sweep reads every held norm within 30 days (0 of 1 swept this check)",
+    "ok": true,
+    "swept": 0,
+    "unread": 0,
+    "versions_checked": 2,
+    "versions_differ": 0
+   }
   }
  },
  "schema": "lexifina-check/1"
