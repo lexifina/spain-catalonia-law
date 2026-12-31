@@ -14900,6 +14900,20 @@
      "sha256": "fbd82235f26280bdd4a1d968d0c0dd2666843c36e89bffa3d54ee1cb23b7ce54"
     }
    ]
+  },
+  {
+   "slug": "ley-2026-016",
+   "short": "Ley 16/2026, de 20 de noviembre",
+   "title": "Ley 16/2026, de 20 de noviembre, de protección de la agricultura profesional directa.",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-27421",
+   "versions": [
+    {
+     "from": "2026-11-24",
+     "units": 15,
+     "source_url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2026-27421",
+     "sha256": "38c9a79c60053adb7986eb160107939d6ae2e3d37b988c1a27e0fe8f81f91495"
+    }
+   ]
   }
  ]
 }
