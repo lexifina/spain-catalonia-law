@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T06:14:03Z",
+ "generated": "2026-12-31T06:56:41Z",
  "latest": {
   "boe-autonomico|spain/catalonia/acts": {
    "attempt": 1,
@@ -15,31 +15,31 @@
     "unread": 0
    },
    "census": {
-    "awaiting_text": 0,
+    "awaiting_text": 1,
     "checked": 2,
-    "current": 261,
+    "current": 262,
     "gone": 0,
-    "held": 378,
+    "held": 379,
     "listed_without_text": 0,
-    "newest_at_source": "BOE-A-2026-25030",
-    "newest_in_repo": "BOE-A-2026-17836",
+    "newest_at_source": "BOE-A-2026-27421",
+    "newest_in_repo": "BOE-A-2026-25030",
     "out_of_scope": 3,
     "pending": 117,
-    "repo": 378,
-    "source_in_scope": 382
+    "repo": 379,
+    "source_in_scope": 383
    },
-   "check_id": "es-boe-autonomico-20261229T061149Z",
+   "check_id": "es-boe-autonomico-20261231T065414Z",
    "commits": {
     "count": 2,
-    "from": "2438d915fd5a394a16c52b0b13e1643c66d0620f",
-    "to": "5b76ac23bfefccc2e339051e909da4ae41a51a35"
+    "from": "a1ab12d1e4ee4e7561adc0cc4d8843948a0dbd15",
+    "to": "8a3838a560f97eb0be869282b90fefe5360f14e2"
    },
    "corpus": "spain/catalonia/acts",
    "error": null,
-   "finished": "2026-12-29T06:12:09Z",
+   "finished": "2026-12-31T06:54:34Z",
    "flags": [
     {
-     "detail": "111 norms new or updated at the BOE over 7 days ago are not here in that form after this check's update",
+     "detail": "97 norms new or updated at the BOE over 7 days ago are not here in that form after this check's update",
      "flag": "publish-lag"
     },
     {
@@ -47,38 +47,57 @@
      "flag": "audit-disagrees"
     }
    ],
-   "gap": 120,
-   "note": "the BOE's list of 12520 consolidated norms (8890 Estatal, 3630 Autonómico) was read once at 05:19 UTC for the 20 Spanish corpora (check es-boe-estatal-20261229T051859Z); this repository's data run to 2026-10-30; 3 norms whose force ran out at the BOE are not held: outside this repository's scope",
+   "gap": 121,
+   "note": "the BOE's list of 12524 consolidated norms (8892 Estatal, 3632 Autonómico) was read once at 05:15 UTC for the 20 Spanish corpora (check es-boe-estatal-20261231T051544Z); this repository's data run to 2026-10-30; 3 norms whose force ran out at the BOE are not held: outside this repository's scope",
    "outcome": "changed",
    "published": {
     "added": [
-     "BOE-A-2026-25030"
+     "BOE-A-2026-27421"
     ],
     "changed": [],
     "removed": []
    },
-   "requests": 17,
+   "requests": 16,
    "runner": "lawwatch spain (e9c9e7e229)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "BOE-A-2026-27421"
+    ],
     "changed": [
+     "BOE-A-2002-1373",
+     "BOE-A-2003-15895",
      "BOE-A-2003-15896",
+     "BOE-A-2003-990",
+     "BOE-A-2006-12066",
      "BOE-A-2006-13087",
-     "BOE-A-2022-13533",
+     "BOE-A-2006-14405",
+     "BOE-A-2007-19189",
+     "BOE-A-2008-3657",
+     "BOE-A-2009-13038",
+     "BOE-A-2009-13567",
+     "BOE-A-2010-10213",
+     "BOE-A-2010-16138",
+     "BOE-A-2014-11992",
+     "BOE-A-2015-9676",
+     "BOE-A-2020-12882",
+     "BOE-A-2021-1663",
+     "BOE-A-2023-3125",
+     "DOGC-f-1997-90001",
+     "DOGC-f-2000-90007",
      "DOGC-f-2002-90024"
     ],
     "removed": []
    },
-   "snapshot": "2026-12-28T14:59:06Z",
+   "snapshot": "2026-12-30T12:46:31Z",
    "source": "boe-autonomico",
-   "started": "2026-12-29T06:11:49Z",
+   "started": "2026-12-31T06:54:14Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 30,
     "examples": [],
-    "held": 1,
-    "method": "each norm's consolidated XML read again from the BOE (api/legislacion-consolidada/id/<id>, 2 reads, 2.5 s apart), rendered by the repository's own builder (es_ccaa.py and gitlaw_common), and the text in force today compared with the files at the tip of main, git blob by git blob (byte for byte); a rotating sweep reads every held norm within 30 days (0 of 1 swept this check)",
+    "held": 2,
+    "method": "each norm's consolidated XML read again from the BOE (api/legislacion-consolidada/id/<id>, 2 reads, 2.5 s apart), rendered by the repository's own builder (es_ccaa.py and gitlaw_common), and the text in force today compared with the files at the tip of main, git blob by git blob (byte for byte); a rotating sweep reads every held norm within 30 days (0 of 2 swept this check)",
     "ok": true,
     "swept": 0,
     "unread": 0,
